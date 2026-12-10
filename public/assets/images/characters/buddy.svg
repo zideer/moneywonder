@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" width="360" height="420" role="img">
+  <defs>
+    <linearGradient id="bdBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF1D8"/><stop offset="1" stop-color="#E7F2EC"/>
+    </linearGradient>
+    <linearGradient id="bdBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD977"/><stop offset="1" stop-color="#F5B93B"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="420" rx="26" fill="url(#bdBg)"/>
+  <g fill="#1F6B4F" opacity=".14"><circle cx="48" cy="300" r="4"/><circle cx="72" cy="300" r="4"/><circle cx="96" cy="300" r="4"/></g>
+  <ellipse cx="180" cy="376" rx="92" ry="15" fill="#16282B" opacity=".10"/>
+  <!-- 腿 -->
+  <path d="M136 300v50" stroke="#B3831C" stroke-width="24" stroke-linecap="round"/>
+  <path d="M224 300v50" stroke="#B3831C" stroke-width="24" stroke-linecap="round"/>
+  <rect x="104" y="342" width="62" height="26" rx="12" fill="#8B5E3C"/>
+  <rect x="194" y="342" width="62" height="26" rx="12" fill="#8B5E3C"/>
+  <!-- 天线 -->
+  <path d="M180 76V48" stroke="#B3831C" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="180" cy="34" r="15" fill="#F5C64F" stroke="#B3831C" stroke-width="3"/>
+  <text x="180" y="41" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#7A5A10">¥</text>
+  <!-- 身体 -->
+  <rect x="92" y="82" width="176" height="200" rx="52" fill="url(#bdBody)" stroke="#C9A227" stroke-width="3"/>
+  <rect x="112" y="104" width="136" height="86" rx="30" fill="#173B3F"/>
+  <circle cx="152" cy="146" r="12" fill="#8FE3C0"/>
+  <circle cx="186" cy="146" r="12" fill="#8FE3C0"/>
+  <path d="M160 168c10 10 30 10 40 0" stroke="#8FE3C0" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="146" cy="142" r="3.4" fill="#fff"/>
+  <circle cx="180" cy="142" r="3.4" fill="#fff"/>
+  <!-- 胸前面板 -->
+  <rect x="134" y="206" width="92" height="52" rx="14" fill="#FFF3D1" stroke="#C9A227" stroke-width="2"/>
+  <path d="M180 216v32M192 224h-16a6 6 0 0 0 0 12h8a6 6 0 0 1 0 12h-16" stroke="#B3831C" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- 手臂 -->
+  <path d="M92 190c-22 8-30 30-22 52" stroke="#F5B93B" stroke-width="24" stroke-linecap="round" fill="none"/>
+  <path d="M268 190c22 8 30 30 22 52" stroke="#F5B93B" stroke-width="24" stroke-linecap="round" fill="none"/>
+  <circle cx="68" cy="252" r="17" fill="#B3831C"/>
+  <circle cx="292" cy="252" r="17" fill="#B3831C"/>
+  <!-- 侧边装饰灯 -->
+  <circle cx="108" cy="286" r="6" fill="#2F8A67"/>
+  <circle cx="252" cy="286" r="6" fill="#DD6B24"/>
+</svg>

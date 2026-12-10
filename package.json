@@ -1,0 +1,18 @@
+{
+  "name": "moneywonder",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "少年财商启蒙馆 — MoneyWonder，面向中国小学生的财商启蒙与经济学常识教育网站",
+  "scripts": {
+    "dev": "node scripts/build-pages.mjs --dev && vite",
+    "build": "node scripts/build-pages.mjs && vite build",
+    "preview": "node scripts/serve-dist.mjs",
+    "gen:images": "node scripts/gen-images.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2",
+    "vite": "^5.4.21"
+  }
+}

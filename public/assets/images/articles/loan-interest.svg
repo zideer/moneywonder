@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+  <defs><clipPath id="frame"><rect width="640" height="400" rx="0"/></clipPath></defs>
+  <g clip-path="url(#frame)"><g><rect width="640" height="400" fill="#E9EEF2"/>
+    <circle cx="560" cy="60" r="120" fill="#D8E6EE" opacity=".55"/>
+    <circle cx="58" cy="360" r="96" fill="#A9C4D6" opacity=".16"/>
+    <g fill="#223C50" opacity=".10"><circle cx="28" cy="24" r="2"/><circle cx="52" cy="24" r="2"/><circle cx="76" cy="24" r="2"/><circle cx="100" cy="24" r="2"/><circle cx="124" cy="24" r="2"/><circle cx="148" cy="24" r="2"/><circle cx="28" cy="48" r="2"/><circle cx="52" cy="48" r="2"/><circle cx="76" cy="48" r="2"/><circle cx="100" cy="48" r="2"/><circle cx="124" cy="48" r="2"/><circle cx="148" cy="48" r="2"/></g><path d="M470-30 660 60v-90Z" fill="#A9C4D6" opacity=".22"/><path d="M0 400V210l150 190Z" fill="#A9C4D6" opacity=".14"/>
+    <ellipse cx="330" cy="332" rx="210" ry="26" fill="#223C50" opacity=".07"/></g><circle cx="58.3" cy="205.8" r="6.3" fill="#A9C4D6" opacity=".38"/><circle cx="118.2" cy="89.0" r="8.7" fill="#A9C4D6" opacity=".38"/><circle cx="176.3" cy="76.2" r="5.2" fill="#A9C4D6" opacity=".38"/><circle cx="513.0" cy="258.0" r="3.8" fill="#A9C4D6" opacity=".38"/><circle cx="458.8" cy="198.2" r="3.4" fill="#A9C4D6" opacity=".38"/><g transform="translate(235.66185333517467 228) scale(1.5)">
+      <ellipse cx="0" cy="52" rx="62" ry="14" fill="#223C50" opacity=".14"/>
+      <rect x="-50" y="18" width="100" height="30" rx="15" fill="#A9C4D6"/>
+      <ellipse cx="0" cy="18" rx="50" ry="13" fill="#D8E6EE"/>
+      <rect x="-50" y="-6" width="100" height="30" rx="15" fill="#A9C4D6"/>
+      <ellipse cx="0" cy="-6" rx="50" ry="13" fill="#D8E6EE"/>
+      <rect x="-50" y="-30" width="100" height="30" rx="15" fill="#A9C4D6"/>
+      <ellipse cx="0" cy="-30" rx="50" ry="13" fill="#D8E6EE"/>
+      <ellipse cx="0" cy="-30" rx="33" ry="8" fill="#34556E" opacity=".25"/>
+      <circle cx="0" cy="-58" r="26" fill="#A9C4D6" stroke="#34556E" stroke-width="2"/>
+      <circle cx="0" cy="-58" r="18" fill="#D8E6EE"/>
+      <text x="0" y="-51" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#223C50">¥</text>
+    </g><g transform="translate(469.32234221618734 300) scale(1)">
+      <rect x="-64" y="-48" width="128" height="96" rx="10" fill="#fff" stroke="#34556E" stroke-width="2" opacity=".92"/>
+      <path d="M-50 30h100M-50-32v62" stroke="#223C50" stroke-width="2" opacity=".35"/>
+      <rect x="-40" y="4" width="16" height="26" rx="3" fill="#A9C4D6"/>
+      <rect x="-16" y="-8" width="16" height="38" rx="3" fill="#A9C4D6"/>
+      <rect x="8" y="-22" width="16" height="52" rx="3" fill="#34556E"/>
+      <path d="M-44-14 -20-26 2-36 24-40" stroke="#34556E" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M24-40h-9M24-40v9" stroke="#34556E" stroke-width="3" stroke-linecap="round"/>
+    </g><g transform="translate(526.7811175779351 100) scale(0.64)">
+      <ellipse cx="0" cy="64" rx="76" ry="12" fill="#223C50" opacity=".14"/>
+      <path d="M-70-14 0-52l70 38Z" fill="#34556E"/>
+      <rect x="-62" y="-14" width="124" height="8" fill="#A9C4D6"/>
+      <rect x="-52" y="-6" width="12" height="52" fill="#A9C4D6"/>
+      <rect x="-22" y="-6" width="12" height="52" fill="#A9C4D6"/>
+      <rect x="10" y="-6" width="12" height="52" fill="#A9C4D6"/>
+      <rect x="42" y="-6" width="12" height="52" fill="#A9C4D6"/>
+      <rect x="-66" y="46" width="132" height="14" rx="3" fill="#34556E"/>
+      <circle cx="0" cy="18" r="16" fill="#D8E6EE" stroke="#34556E" stroke-width="2"/>
+      <text x="0" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#223C50">¥</text>
+    </g></g>
+</svg>
