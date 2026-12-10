@@ -60,7 +60,9 @@ node scripts/screenshots.mjs   # 需先开着 npm run preview
 仓库已带 `.github/workflows/deploy.yml`：
 
 1. 在仓库 **Settings → Pages → Source** 选择 **GitHub Actions**。
-2. 推送到 `main` 分支，工作流会执行 `npm ci` + `npm run build`，把 `dist/` 发布出去。
+2. 推送到 `main` 分支，工作流会执行 `npm ci` → `npm run build` → `npm run check`，把 `dist/` 发布出去。
+
+首次部署若在 *Configure Pages* 步骤报 `Get Pages site failed ... Not Found`，说明这个仓库还没启用 Pages：先完成第 1 步再重跑工作流。工作流里的 `enablement: true` 会尝试自动开启，但 `github.token` 通常没有创建站点的管理员权限；报 `Resource not accessible by integration` 时删掉该行即可，站点仍会用已启用的配置部署。
 
 站点基路径写死在两处，仓库改名或改用户名时需要同步修改：
 
